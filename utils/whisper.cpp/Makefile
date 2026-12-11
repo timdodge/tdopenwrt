@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=whisper.cpp
-PKG_VERSION:=1.9.5
+PKG_VERSION:=1.9.6
 PKG_RELEASE:=1
 
 PKG_SOURCE:=v$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://github.com/ggml-org/$(PKG_NAME)/archive/refs/tags/v$(PKG_VERSION).tar.gz?
-PKG_HASH:=ff1a9053feb509ff9d7729703355541ae9690073a6b1c40eb692c962e0dc1720
+PKG_HASH:=7ab15dc88022d2425ad94dcffd8abbf1b6d7018089b4e48d6b40780738e0b445
 
 PKG_MAINTAINER:=Tim Dodge <tim@dodge.me.uk>
 PKG_LICENSE:=MIT

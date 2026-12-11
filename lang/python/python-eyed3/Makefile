@@ -8,16 +8,16 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=python-eyed3
-PKG_VERSION:=0.9.9
+PKG_VERSION:=0.9.10
 PKG_RELEASE:=1
 
 PYPI_NAME:=eyed3
 #PYTHON3_PKG_WHEEL_NAME:=eyed3
-PKG_HASH:=a8affaae19384aca66f6efef3babd705042a76e546f08e886f5f28691ac62a3b
+PKG_HASH:=829e92f22789259ebf91421374ae61033a03b8b2c4534d6d1b1d056059067dd1
 
 PKG_MAINTAINER:=Tim Dodge <tim@dodge.me.uk>
 PKG_LICENSE:=GPL3
-PKG_LICENSE_FILES:=LICENSE.txt
+PKG_LICENSE_FILES:=LICENSE
 
 include $(TOPDIR)/feeds/packages/lang/python/pypi.mk
 include $(INCLUDE_DIR)/package.mk

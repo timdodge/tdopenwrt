@@ -8,11 +8,11 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=python-multidict
-PKG_VERSION:=7.1.0
+PKG_VERSION:=7.2.1
 PKG_RELEASE:=1
 
 PYPI_NAME:=multidict
-PKG_HASH:=61a4e5d81b8d4e4ad61964b230129e7a2b914793d96289029078fc9009f074ec
+PKG_HASH:=e8af3e6f1bdbc31fd762b094133b478b89988eaebc63cbe82b1d9e3bbd15cede
 
 PKG_MAINTAINER:=Josef Schlehofer <pepe.schlehofer@gmail.com>
 PKG_LICENSE:=Apache-2.0

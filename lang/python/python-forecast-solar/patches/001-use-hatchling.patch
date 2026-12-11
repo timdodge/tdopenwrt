@@ -1,0 +1,10 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -106,5 +106,5 @@
+ max-complexity = 25
+ 
+ [build-system]
+-build-backend = "uv_build"
+-requires = ["uv_build>=0.12.13,<0.14"]
++build-backend = "hatchling.build"
++requires = ["hatchling"]

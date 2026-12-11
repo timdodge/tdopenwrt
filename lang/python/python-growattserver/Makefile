@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=python-growattserver
-PKG_VERSION:=2.2.0
+PKG_VERSION:=2.3.2
 PKG_RELEASE:=1
 
 
 PYPI_NAME:=growattserver
-PKG_HASH:=a8fcf4867de4d8f609c850225442e76c43060592c60acc904fea72a69fa1a268
+PKG_HASH:=72607926288f4edb55d9ad2d0b349297c636cd0fb3108de14a561e3cd834731e
 
 PKG_MAINTAINER:=Tim Dodge <tim@dodge.me.uk>
 PKG_LICENSE:=MIT

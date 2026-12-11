@@ -8,17 +8,17 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=python3-forecast-solar
-PKG_VERSION:=5.0.1
+PKG_VERSION:=6.0.0
 PKG_RELEASE:=1
 
 PYPI_NAME:=forecast_solar
-PKG_HASH:=cc84a042a4b1076bc9dc25932472d267f72cdca70a4a8b3c74ac6672644d1a66
+PKG_HASH:=287a145c8f553db466d5fe44ad043b7ec01e3a1b5368b1e0fc44702c53061a20
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
 PKG_MAINTAINER:=Tim Dodge <tim@dodge.me.uk>
 
-PKG_BUILD_DEPENDS:=python-poetry-core/host
+PKG_BUILD_DEPENDS:=python-hatchling/host
 
 include $(TOPDIR)/feeds/packages/lang/python/pypi.mk
 include $(INCLUDE_DIR)/package.mk
